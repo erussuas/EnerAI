@@ -1,0 +1,118 @@
+{
+  "id": "m1",
+  "title": "AI without the hype",
+  "subtitle": "What actually changed \u2014 and why it matters for energy and utility management",
+  "status": "ready",
+  "estimated_minutes": 45,
+  "objectives": [
+    "Distinguish rules-based automation, machine learning, generative AI and agentic AI.",
+    "Recognize which energy-management workflows are well suited to AI and which are not.",
+    "Explain why unstructured data is a major source of AI opportunity in this industry.",
+    "Identify the role of deterministic controls, human review and domain expertise.",
+    "Translate AI capability into business-model implications rather than technology hype."
+  ],
+  "sections": [
+    {
+      "heading": "1. The shift: from software that executes rules to software that interprets context",
+      "body": "\nTraditional enterprise software is strongest when the world can be expressed as fields, tables, workflows and explicit rules. Energy-management businesses have therefore spent decades converting messy reality \u2014 invoices, contracts, tariffs, emails, meter files, regulatory notices and analyst judgment \u2014 into structured data that software can process.\n\nModern AI changes the boundary. Large language and multimodal models can work directly with documents, language, images and semi-structured information. They do not eliminate the need for systems of record; they reduce the amount of manual work required to get information into, reconcile it with, and reason across those systems.\n\nFor energy-management firms, this matters because a surprising share of operating cost is not caused by the final calculation. It is caused by finding, interpreting, normalizing, checking and explaining the information needed to make the calculation.\n",
+      "callout": "Core idea: AI attacks the 'interpretation layer' that historically sat between messy energy information and deterministic enterprise systems."
+    },
+    {
+      "heading": "2. Four different things people call AI",
+      "body": "\n**Rules-based automation** follows explicit logic: if a bill is 20% above a threshold, flag it. It is predictable and auditable, but brittle when inputs vary.\n\n**Machine learning** learns statistical patterns from data: forecast next month's load, classify a meter profile, estimate expected consumption, detect anomalies.\n\n**Generative AI** produces or interprets language, documents, code and other content. In energy management it can summarize a contract, explain a variance, classify an invoice exception, draft a client briefing, or translate a regulatory notice into operational implications.\n\n**Agentic AI** combines models with tools, memory, workflows and permissions so the system can pursue a multi-step objective: retrieve a missing invoice, reconcile it to an account, compare it to historical usage, investigate a tariff change, prepare an exception note and route it for approval.\n",
+      "exercise": {
+        "prompt": "Classify each example as Rules, ML, Generative AI, or Agentic AI.",
+        "items": [
+          "Flag any invoice whose late fee exceeds $500.",
+          "Forecast next month's hourly electricity load.",
+          "Read a 70-page retail electricity contract and summarize termination rights.",
+          "Detect a missing bill, retrieve it from a portal, validate it and route it for approval."
+        ]
+      }
+    },
+    {
+      "heading": "3. Why energy and utility management is unusually exposed",
+      "body": "\nThe industry combines four characteristics that make it especially susceptible to AI-enabled redesign:\n\n1. **High information friction.** Data arrives from thousands of utilities, suppliers, portals, invoices, spreadsheets, APIs and emails.\n2. **Large amounts of expert interpretation.** Analysts routinely infer what a charge means, whether a variance matters, which account maps to which site, or what a contract clause implies.\n3. **Repeatable workflows with expensive exceptions.** Most transactions are routine; the operational burden comes from the minority that are ambiguous or broken.\n4. **A valuable decision layer.** The purpose is not simply to collect data. It is to decide what to buy, what to fix, what to hedge, what to report and what to recommend.\n\nThat combination is ideal for a hybrid architecture: deterministic systems for calculations and control, AI for interpretation and orchestration, and humans for judgment, accountability and exception handling.\n",
+      "callout": "AI is most valuable where the workflow is repetitive but the inputs are inconsistent."
+    },
+    {
+      "heading": "4. Structured vs. unstructured energy information",
+      "body": "\nA conventional utility-management platform prefers structured records: account number, service period, kWh, demand, cost, meter ID, supplier, tariff and site.\n\nBut the commercial reality surrounding those records is much broader: invoice PDFs, supplier emails, contract clauses, utility notices, tariff sheets, ESG questionnaires, regulatory text, consultant notes and customer instructions.\n\nHistorically, firms handled this gap with people. AI provides a new translation layer between unstructured information and structured workflows.\n\nThis does **not** mean the database disappears. The more consequential the action, the more important it is to convert AI-derived interpretation into validated structured data before downstream calculations or transactions occur.\n"
+    },
+    {
+      "heading": "5. What AI is good at \u2014 and where it is dangerous",
+      "body": "\nAI is strong at classification, extraction, summarization, comparison, drafting, pattern recognition, natural-language interfaces and synthesizing information across sources.\n\nIt is weaker when the task requires guaranteed arithmetic correctness, authoritative source-of-record status, exact transactional execution without controls, or decisions where the model lacks sufficient context.\n\nThe correct architecture is therefore rarely 'replace the application with a chatbot.' It is more often:\n\n**System of record + deterministic calculation layer + AI reasoning/orchestration layer + human governance.**\n\nThis distinction is strategically important. Firms that simply bolt chat onto an old workflow may improve convenience. Firms that redesign the workflow around AI-supported exception management may change the cost structure.\n",
+      "reflection": "Where in your current organization are highly paid people acting mainly as translators between unstructured information and structured systems?"
+    },
+    {
+      "heading": "6. The economic consequence",
+      "body": "\nThe deepest effect of AI may not be that energy experts disappear. It may be that dramatically fewer expert-hours are needed per customer, site or dollar of energy spend.\n\nIf that happens, three things follow:\n\n- Cost-to-serve falls for AI-native providers.\n- Routine analytical outputs become harder to differentiate and price at a premium.\n- Human expertise migrates toward judgment, governance, customer influence, transaction execution and complex problem solving.\n\nThis creates a strategic tension for incumbent service firms: the same labor leverage that improves margin can undermine revenue models based on headcount, hours or opaque operational complexity.\n",
+      "callout": "The strategic question is not 'Can AI do the analyst's job?' It is 'Which parts of the analyst's workload stop being economically scarce?'"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Which architecture is generally the safest and most scalable for consequential energy-management workflows?",
+      "choices": [
+        "Replace the system of record with an LLM",
+        "Use AI for every calculation and eliminate deterministic rules",
+        "Combine systems of record, deterministic controls, AI reasoning and human governance",
+        "Use only rules-based automation because AI cannot be audited"
+      ],
+      "answer": 2,
+      "explanation": "AI is powerful for interpretation and orchestration, while systems of record and deterministic controls provide consistency, auditability and transactional integrity."
+    },
+    {
+      "question": "Why are utility-management workflows particularly attractive for AI?",
+      "choices": [
+        "Energy data is always clean and standardized",
+        "The sector contains repetitive workflows fed by inconsistent information and many exceptions",
+        "Energy procurement requires no human judgment",
+        "Utilities already expose all information through perfect APIs"
+      ],
+      "answer": 1,
+      "explanation": "The combination of repetition, messy inputs and costly exception handling creates a strong opportunity for AI-assisted workflow redesign."
+    },
+    {
+      "question": "Which task is the clearest example of agentic AI?",
+      "choices": [
+        "Calculating sales tax from a known rate",
+        "Summarizing a contract",
+        "Forecasting monthly consumption",
+        "Finding a missing bill, retrieving it, validating it and routing the exception"
+      ],
+      "answer": 3,
+      "explanation": "Agentic systems pursue multi-step objectives and use tools/workflows rather than only generating a single response."
+    },
+    {
+      "question": "What is a likely business-model effect of AI in energy services?",
+      "choices": [
+        "Every existing service becomes more expensive",
+        "Expertise becomes irrelevant",
+        "Fewer expert-hours may be required to deliver a given amount of customer value",
+        "Systems of record will no longer be needed"
+      ],
+      "answer": 2,
+      "explanation": "AI can compress the labor required for interpretation, research and routine analysis while increasing the relative importance of expert judgment and accountability."
+    },
+    {
+      "question": "Which use case should generally rely most heavily on deterministic controls?",
+      "choices": [
+        "Drafting an executive summary",
+        "Classifying a customer email",
+        "Posting an approved financial transaction or invoice amount",
+        "Brainstorming decarbonization ideas"
+      ],
+      "answer": 2,
+      "explanation": "Consequential transactions and exact calculations benefit from deterministic validation and controlled execution."
+    }
+  ],
+  "takeaways": [
+    "AI expands automation into interpretation, not just calculation.",
+    "The highest-value architecture is hybrid: deterministic systems + AI + humans.",
+    "Unstructured energy information is a major source of hidden operating cost.",
+    "AI-native competitors can attack cost-to-serve, not merely improve user experience.",
+    "The scarcity of human expertise shifts toward judgment, trust, accountability and action."
+  ],
+  "next_module_teaser": "Module 2 maps these capabilities across the full energy-management value chain and identifies where disruption is likely to arrive first."
+}

@@ -1,0 +1,57 @@
+{
+  "title": "AI & the Future of Energy and Utility Management",
+  "subtitle": "An executive/practitioner crash course",
+  "version": "0.1.0",
+  "audience": "Energy, utility-management, sustainability, procurement and advisory professionals",
+  "estimated_hours": "6\u20138",
+  "modules": [
+    {
+      "id": "m1",
+      "title": "AI without the hype",
+      "status": "ready",
+      "estimated_minutes": 45
+    },
+    {
+      "id": "m2",
+      "title": "AI across the energy-management value chain",
+      "status": "placeholder",
+      "estimated_minutes": 50
+    },
+    {
+      "id": "m3",
+      "title": "The AI-native utility data platform",
+      "status": "placeholder",
+      "estimated_minutes": 55
+    },
+    {
+      "id": "m4",
+      "title": "AI in procurement and risk management",
+      "status": "placeholder",
+      "estimated_minutes": 50
+    },
+    {
+      "id": "m5",
+      "title": "AI in sustainability and decarbonization",
+      "status": "placeholder",
+      "estimated_minutes": 50
+    },
+    {
+      "id": "m6",
+      "title": "The rise of the AI energy agent",
+      "status": "placeholder",
+      "estimated_minutes": 50
+    },
+    {
+      "id": "m7",
+      "title": "Business-model disruption and opportunity",
+      "status": "placeholder",
+      "estimated_minutes": 55
+    },
+    {
+      "id": "m8",
+      "title": "Capstone: design the energy-management company of 2030",
+      "status": "placeholder",
+      "estimated_minutes": 70
+    }
+  ]
+}

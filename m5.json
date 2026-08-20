@@ -1,0 +1,13 @@
+{
+  "id": "m5",
+  "title": "AI in sustainability and decarbonization",
+  "status": "placeholder",
+  "estimated_minutes": 50,
+  "objectives": [
+    "Content will be developed in the next course iteration."
+  ],
+  "sections": [],
+  "quiz": [],
+  "takeaways": [],
+  "development_notes": "Placeholder intentionally retained so the app architecture does not change as modules are added."
+}
